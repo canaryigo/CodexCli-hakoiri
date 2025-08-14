@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>箱入り娘（Hakoiri Musume / Klotski）</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <h1>箱入り娘</h1>
+      <div class="controls">
+        <button id="resetBtn" title="最初から">リセット</button>
+        <button id="undoBtn" title="一手戻す">アンドゥ</button>
+        <span class="moves">手数: <strong id="moveCount">0</strong></span>
+      </div>
+    </header>
+
+    <main class="game-wrap">
+      <div id="board" class="board" aria-label="4x5 盤面"></div>
+      <div id="winOverlay" class="overlay hidden" role="dialog" aria-modal="true">
+        <div class="dialog">
+          <h2>クリア！</h2>
+          <p>おめでとうございます！</p>
+          <button id="playAgainBtn">もう一度</button>
+        </div>
+      </div>
+    </main>
+
+    <footer class="hint">
+      ピースを選択して表示される矢印で移動（1マス）。矢印キーでも操作可。
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+  </html>
+
